@@ -1,0 +1,2 @@
+Welcome to the local-danger wiki!
+I'd appreciate it if you could help me with this. I'm trying to make something that could help everyone during emergencies. Something we could use to know if someone needs help and their location for us to be able to immediately render assistance to them. This could help us know the fastest and safest route going to the person in distress. I'd appreciate all the help anyone could give. Thank you!
